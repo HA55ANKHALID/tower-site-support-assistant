@@ -1,0 +1,3 @@
+STATUS: NOT DEPLOYED — no verified public application URL yet.
+After deployment, replace this text with the actual accessible Streamlit URL.
+See README.md for setup and deployment instructions.

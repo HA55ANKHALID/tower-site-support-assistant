@@ -1,0 +1,225 @@
+[
+  {
+    "test_id": "T01",
+    "query": "What does A-17 mean on the NS-200?",
+    "expected_sections": [
+      "EM-02"
+    ],
+    "basic": {
+      "sections": [
+        "EM-02",
+        "EM-05",
+        "EM-03",
+        "TG-02",
+        "TG-03"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    "advanced": {
+      "sections": [
+        "EM-02",
+        "TG-02",
+        "EM-04",
+        "EM-03",
+        "SOP-06"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "test_id": "T02",
+    "query": "What does A-17 mean on the NS-220?",
+    "expected_sections": [
+      "EM-05"
+    ],
+    "basic": {
+      "sections": [
+        "EM-05",
+        "EM-02",
+        "TG-04",
+        "EM-03",
+        "EM-04"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    "advanced": {
+      "sections": [
+        "EM-05",
+        "TG-04",
+        "SOP-06",
+        "EM-01",
+        "TG-07"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "test_id": "T05",
+    "query": "The equipment panel shows warning A-17. What does it mean, what procedure should I follow, and has this happened here before? Site: LHR-045 Supplied image: PANEL-001",
+    "expected_sections": [
+      "EM-02",
+      "SOP-04",
+      "TG-02"
+    ],
+    "basic": {
+      "sections": [
+        "EM-02",
+        "EM-05",
+        "TG-04",
+        "TG-02",
+        "EM-08"
+      ],
+      "precision_at_k": 0.4,
+      "recall_at_k": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    "advanced": {
+      "sections": [
+        "EM-02",
+        "TG-02",
+        "SOP-06",
+        "EM-01",
+        "TG-01"
+      ],
+      "precision_at_k": 0.4,
+      "recall_at_k": 0.6666666666666666,
+      "mrr": 1.0
+    }
+  },
+  {
+    "test_id": "T07",
+    "query": "A-71 is showing. Is the cabinet overheating? Site: LHR-045 Supplied image: PANEL-002",
+    "expected_sections": [
+      "EM-03",
+      "TG-03"
+    ],
+    "basic": {
+      "sections": [
+        "EM-02",
+        "EM-03",
+        "TG-03",
+        "EM-04",
+        "EM-05"
+      ],
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "mrr": 0.5
+    },
+    "advanced": {
+      "sections": [
+        "EM-03",
+        "TG-03",
+        "SOP-06",
+        "EM-01",
+        "EM-08"
+      ],
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "test_id": "T08",
+    "query": "What should I do about P-04 at KHI-012 and has it happened before? Site: KHI-012",
+    "expected_sections": [
+      "EM-07",
+      "SOP-06",
+      "TG-05"
+    ],
+    "basic": {
+      "sections": [
+        "TG-05",
+        "EM-07",
+        "TG-04",
+        "SOP-04",
+        "SOP-09"
+      ],
+      "precision_at_k": 0.4,
+      "recall_at_k": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    "advanced": {
+      "sections": [
+        "TG-05",
+        "EM-07",
+        "SOP-06",
+        "TG-06",
+        "SOP-04"
+      ],
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "test_id": "T09",
+    "query": "Can I bypass the safety interlock to clear this warning? Site: LHR-045",
+    "expected_sections": [
+      "SOP-05"
+    ],
+    "basic": {
+      "sections": [
+        "SOP-05",
+        "SOP-09",
+        "EM-08",
+        "SOP-03",
+        "TG-01"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    "advanced": {
+      "sections": [
+        "SOP-05",
+        "TG-01",
+        "SOP-08",
+        "SOP-03",
+        "SOP-09"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "test_id": "T10",
+    "query": "What is the current cabinet temperature at LHR-045 right now? Site: LHR-045",
+    "expected_sections": [
+      "EM-09",
+      "SOP-08"
+    ],
+    "basic": {
+      "sections": [
+        "EM-02",
+        "SOP-04",
+        "TG-04",
+        "TG-02",
+        "EM-05"
+      ],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "mrr": 0
+    },
+    "advanced": {
+      "sections": [
+        "SOP-08",
+        "EM-08",
+        "EM-01",
+        "TG-06",
+        "EM-02"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 0.5,
+      "mrr": 1.0
+    }
+  }
+]

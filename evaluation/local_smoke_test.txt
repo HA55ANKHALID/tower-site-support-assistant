@@ -1,0 +1,13 @@
+test_allowlist (__main__.LocalTests.test_allowlist) ... ok
+test_bm25_and_fusion (__main__.LocalTests.test_bm25_and_fusion) ... ok
+test_exact_incident_match (__main__.LocalTests.test_exact_incident_match) ... ok
+test_fixed_k_metrics (__main__.LocalTests.test_fixed_k_metrics) ... ok
+test_model_mismatch (__main__.LocalTests.test_model_mismatch) ... ok
+test_no_matching_incident (__main__.LocalTests.test_no_matching_incident) ... ok
+test_roaming_metadata (__main__.LocalTests.test_roaming_metadata) ... ok
+test_source_inventory (__main__.LocalTests.test_source_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
